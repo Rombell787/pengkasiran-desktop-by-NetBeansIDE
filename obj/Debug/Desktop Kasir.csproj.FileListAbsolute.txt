@@ -1,0 +1,25 @@
+C:\file\coding\remidi\Desktop Kasir\bin\Debug\Desktop Kasir.exe.config
+C:\file\coding\remidi\Desktop Kasir\bin\Debug\Desktop Kasir.exe
+C:\file\coding\remidi\Desktop Kasir\bin\Debug\Desktop Kasir.pdb
+C:\file\coding\remidi\Desktop Kasir\obj\Debug\Desktop Kasir.csproj.AssemblyReference.cache
+C:\file\coding\remidi\Desktop Kasir\obj\Debug\Desktop_Kasir.Properties.Resources.resources
+C:\file\coding\remidi\Desktop Kasir\obj\Debug\Desktop Kasir.csproj.GenerateResource.cache
+C:\file\coding\remidi\Desktop Kasir\obj\Debug\Desktop Kasir.csproj.CoreCompileInputs.cache
+C:\file\coding\remidi\Desktop Kasir\obj\Debug\Desktop Kasir.exe
+C:\file\coding\remidi\Desktop Kasir\obj\Debug\Desktop Kasir.pdb
+C:\file\coding\remidi\Desktop Kasir\bin\Debug\Database\kasir_db.sql
+C:\file\coding\remidi\Desktop Kasir\bin\Debug\Google.Protobuf.dll
+C:\file\coding\remidi\Desktop Kasir\bin\Debug\Google.Protobuf.pdb
+C:\file\coding\remidi\Desktop Kasir\bin\Debug\K4os.Compression.LZ4.dll
+C:\file\coding\remidi\Desktop Kasir\bin\Debug\K4os.Compression.LZ4.Streams.dll
+C:\file\coding\remidi\Desktop Kasir\bin\Debug\K4os.Hash.xxHash.dll
+C:\file\coding\remidi\Desktop Kasir\bin\Debug\MySql.Data.dll
+C:\file\coding\remidi\Desktop Kasir\bin\Debug\BouncyCastle.Crypto.dll
+C:\file\coding\remidi\Desktop Kasir\bin\Debug\System.Buffers.dll
+C:\file\coding\remidi\Desktop Kasir\bin\Debug\System.IO.Pipelines.dll
+C:\file\coding\remidi\Desktop Kasir\bin\Debug\System.Memory.dll
+C:\file\coding\remidi\Desktop Kasir\bin\Debug\System.Numerics.Vectors.dll
+C:\file\coding\remidi\Desktop Kasir\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\file\coding\remidi\Desktop Kasir\bin\Debug\System.Threading.Tasks.Extensions.dll
+C:\file\coding\remidi\Desktop Kasir\obj\Debug\Desktop Kasir.exe.config
+C:\file\coding\remidi\Desktop Kasir\obj\Debug\Desktop Kasir.csproj.CopyComplete

@@ -1,0 +1,162 @@
+<?xml version="1.0" standalone="yes"?>
+<KasirDataSet>
+  <xs:schema id="KasirDataSet" xmlns="" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xs:element name="KasirDataSet" msdata:IsDataSet="true" msdata:UseCurrentLocale="true">
+      <xs:complexType>
+        <xs:choice minOccurs="0" maxOccurs="unbounded">
+          <xs:element name="Kategori">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="Id" type="xs:int" />
+                <xs:element name="NamaKategori" type="xs:string" minOccurs="0" />
+              </xs:sequence>
+            </xs:complexType>
+          </xs:element>
+          <xs:element name="Barang">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="Id" type="xs:int" />
+                <xs:element name="KategoriId" type="xs:int" minOccurs="0" />
+                <xs:element name="Kode" type="xs:string" minOccurs="0" />
+                <xs:element name="NamaBarang" type="xs:string" minOccurs="0" />
+                <xs:element name="Harga" type="xs:decimal" minOccurs="0" />
+                <xs:element name="Stok" type="xs:int" minOccurs="0" />
+              </xs:sequence>
+            </xs:complexType>
+          </xs:element>
+          <xs:element name="Users">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="Id" type="xs:int" />
+                <xs:element name="Username" type="xs:string" minOccurs="0" />
+                <xs:element name="PasswordHash" type="xs:string" minOccurs="0" />
+                <xs:element name="NamaLengkap" type="xs:string" minOccurs="0" />
+                <xs:element name="Role" type="xs:string" minOccurs="0" />
+              </xs:sequence>
+            </xs:complexType>
+          </xs:element>
+          <xs:element name="Transaksi">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="Id" type="xs:int" />
+                <xs:element name="NoTransaksi" type="xs:string" minOccurs="0" />
+                <xs:element name="Tanggal" type="xs:dateTime" minOccurs="0" />
+                <xs:element name="Kasir" type="xs:string" minOccurs="0" />
+                <xs:element name="Total" type="xs:decimal" minOccurs="0" />
+                <xs:element name="Bayar" type="xs:decimal" minOccurs="0" />
+                <xs:element name="Kembalian" type="xs:decimal" minOccurs="0" />
+              </xs:sequence>
+            </xs:complexType>
+          </xs:element>
+          <xs:element name="TransaksiDetail">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="Id" type="xs:int" />
+                <xs:element name="TransaksiId" type="xs:int" minOccurs="0" />
+                <xs:element name="BarangId" type="xs:int" minOccurs="0" />
+                <xs:element name="NamaBarang" type="xs:string" minOccurs="0" />
+                <xs:element name="Harga" type="xs:decimal" minOccurs="0" />
+                <xs:element name="Qty" type="xs:int" minOccurs="0" />
+                <xs:element name="Subtotal" type="xs:decimal" minOccurs="0" />
+              </xs:sequence>
+            </xs:complexType>
+          </xs:element>
+        </xs:choice>
+      </xs:complexType>
+      <xs:unique name="Constraint1" msdata:PrimaryKey="true">
+        <xs:selector xpath=".//Kategori" />
+        <xs:field xpath="Id" />
+      </xs:unique>
+      <xs:unique name="Barang_Constraint1" msdata:ConstraintName="Constraint1" msdata:PrimaryKey="true">
+        <xs:selector xpath=".//Barang" />
+        <xs:field xpath="Id" />
+      </xs:unique>
+      <xs:unique name="Users_Constraint1" msdata:ConstraintName="Constraint1" msdata:PrimaryKey="true">
+        <xs:selector xpath=".//Users" />
+        <xs:field xpath="Id" />
+      </xs:unique>
+      <xs:unique name="Transaksi_Constraint1" msdata:ConstraintName="Constraint1" msdata:PrimaryKey="true">
+        <xs:selector xpath=".//Transaksi" />
+        <xs:field xpath="Id" />
+      </xs:unique>
+      <xs:unique name="TransaksiDetail_Constraint1" msdata:ConstraintName="Constraint1" msdata:PrimaryKey="true">
+        <xs:selector xpath=".//TransaksiDetail" />
+        <xs:field xpath="Id" />
+      </xs:unique>
+    </xs:element>
+  </xs:schema>
+  <Kategori>
+    <Id>1</Id>
+    <NamaKategori>Makanan</NamaKategori>
+  </Kategori>
+  <Kategori>
+    <Id>2</Id>
+    <NamaKategori>Minuman</NamaKategori>
+  </Kategori>
+  <Kategori>
+    <Id>3</Id>
+    <NamaKategori>Snack</NamaKategori>
+  </Kategori>
+  <Barang>
+    <Id>1</Id>
+    <KategoriId>1</KategoriId>
+    <Kode>MKN001</Kode>
+    <NamaBarang>Nasi Goreng</NamaBarang>
+    <Harga>18000</Harga>
+    <Stok>50</Stok>
+  </Barang>
+  <Barang>
+    <Id>2</Id>
+    <KategoriId>1</KategoriId>
+    <Kode>MKN002</Kode>
+    <NamaBarang>Mie Goreng</NamaBarang>
+    <Harga>15000</Harga>
+    <Stok>50</Stok>
+  </Barang>
+  <Barang>
+    <Id>3</Id>
+    <KategoriId>2</KategoriId>
+    <Kode>MNM001</Kode>
+    <NamaBarang>Es Teh Manis</NamaBarang>
+    <Harga>6000</Harga>
+    <Stok>100</Stok>
+  </Barang>
+  <Barang>
+    <Id>4</Id>
+    <KategoriId>2</KategoriId>
+    <Kode>MNM002</Kode>
+    <NamaBarang>Es Jeruk</NamaBarang>
+    <Harga>5000</Harga>
+    <Stok>50</Stok>
+  </Barang>
+  <Barang>
+    <Id>5</Id>
+    <KategoriId>3</KategoriId>
+    <Kode>SNK001</Kode>
+    <NamaBarang>Keripik Singkong</NamaBarang>
+    <Harga>8000</Harga>
+    <Stok>40</Stok>
+  </Barang>
+  <Barang>
+    <Id>6</Id>
+    <KategoriId>3</KategoriId>
+    <Kode>SNK002</Kode>
+    <NamaBarang>Kacang Atom</NamaBarang>
+    <Harga>6000</Harga>
+    <Stok>40</Stok>
+  </Barang>
+  <Users>
+    <Id>1</Id>
+    <Username>admin</Username>
+    <PasswordHash>240be518fabd2724ddb6f04eeb1da5967448d7e831c08c8fa822809f74c720a9</PasswordHash>
+    <NamaLengkap>Administrator</NamaLengkap>
+    <Role>Admin</Role>
+  </Users>
+  <Users>
+    <Id>2</Id>
+    <Username>kasir</Username>
+    <PasswordHash>f02b7c1e519e4fa436147f7e1399974f9510aa9c8e0cb8be29151eb540f9d214</PasswordHash>
+    <NamaLengkap>Kasir Toko</NamaLengkap>
+    <Role>Kasir</Role>
+  </Users>
+</KasirDataSet>

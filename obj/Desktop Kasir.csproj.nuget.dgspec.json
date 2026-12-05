@@ -1,0 +1,57 @@
+{
+  "format": 1,
+  "restore": {
+    "C:\\file\\coding\\remidi\\Desktop Kasir\\Desktop Kasir.csproj": {}
+  },
+  "projects": {
+    "C:\\file\\coding\\remidi\\Desktop Kasir\\Desktop Kasir.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\file\\coding\\remidi\\Desktop Kasir\\Desktop Kasir.csproj",
+        "projectName": "Desktop Kasir",
+        "projectPath": "C:\\file\\coding\\remidi\\Desktop Kasir\\Desktop Kasir.csproj",
+        "packagesPath": "C:\\Users\\user\\.nuget\\packages\\",
+        "outputPath": "C:\\file\\coding\\remidi\\Desktop Kasir\\obj\\",
+        "projectStyle": "PackageReference",
+        "skipContentFileWrite": true,
+        "configFilePaths": [
+          "C:\\file\\coding\\remidi\\Desktop Kasir\\NuGet.Config",
+          "C:\\Users\\user\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net472"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net472": {
+            "projectReferences": {}
+          }
+        }
+      },
+      "frameworks": {
+        "net472": {
+          "dependencies": {
+            "MySql.Data": {
+              "target": "Package",
+              "version": "[8.0.33, )"
+            }
+          }
+        }
+      },
+      "runtimes": {
+        "win": {
+          "#import": []
+        },
+        "win-x64": {
+          "#import": []
+        },
+        "win-x86": {
+          "#import": []
+        }
+      }
+    }
+  }
+}
